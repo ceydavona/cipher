@@ -1,17 +1,17 @@
-# cipher
+# CIPHER - Siber İstihbarat Katalog Uygulaması
 
-A new Flutter project.
+Bu uygulama, Mobil Uygulama Geliştirme eğitimi bitirme projesi olarak tarafımdan geliştirilmiştir. Proje yönergesinde belirtilen "Mini Katalog" isterleri temel alınarak; siber güvenlik odaklı bir "Tehdit İstihbarat Paneli" konseptinde, özgün bir mimariyle tasarlanmıştır.
 
-## Getting Started
+## Proje Tanımı
+Uygulama; güncel siber güvenlik haberlerini listeleme, detaylarını görüntüleme ve önemli verileri yerel hafızada (Vault) saklama özelliklerini içerir. Eğitim hedefleri doğrultusunda temiz kod prensipleri ve modüler klasör yapısı kullanılmıştır.
 
-This project is a starting point for a Flutter application.
+## Teknik Bilgiler
+- **Flutter Sürümü:** 3.41.6
+- **Dart Sürümü:** 3.11.4
+- **Mimari:** Modüler Klasör Yapısı (Models, Screens, Services, Theme)
+- **Kullanılan Yapılar:** Navigator, Route Arguments, GridView, ListView.builder
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Çalıştırma Adımları
+1. Bu GitHub deposunu yerel bilgisayarınıza indirin.
+2. Terminal üzerinden proje dizinine giderek `flutter pub get` komutunu çalıştırın.
+3. Uygun bir emülatör veya fiziksel cihaz bağlıyken `flutter run` komutu ile uygulamayı başlatın.
